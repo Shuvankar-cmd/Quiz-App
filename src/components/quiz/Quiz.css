@@ -1,0 +1,174 @@
+/* .container{
+    width:650px;
+    margin: auto;
+    margin-top: 150px;
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 50px;
+    border-radius: 10px;
+
+}
+.container h2{
+    font-size: 27px;
+    font-weight: 500;
+
+}
+.container ul li{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding-left: 15px;
+    border: 1px solid #686868;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+
+}
+.container button{
+    margin: auto;
+    width: 250px;
+    height: 65px;
+    background: #553f9a;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+}
+ .container .index{
+    
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.container .Correct{
+    background:#dffff2;
+    border-color: #00d397;
+
+}
+.Wrong{
+    background:#ffdbdb;
+    border-color: #ff0000;
+} */
+ .container{
+    width: 90%;
+    max-width: 650px;
+    margin: auto;
+    margin-top: 100px;
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* Question */
+.container h2{
+    font-size: 27px;
+    font-weight: 500;
+}
+
+/* Options */
+.container ul{
+    padding: 0;
+}
+
+.container ul li{
+    display: flex;
+    align-items: center;
+    min-height: 60px;
+    padding: 15px;
+    border: 1px solid #686868;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Button */
+.container button{
+    margin: auto;
+    width: 220px;
+    height: 60px;
+    background: #553f9a;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Question Index */
+.container .index{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Correct & Wrong */
+.container .Correct{
+    background:#dffff2;
+    border-color:#00d397;
+}
+
+.container .Wrong{
+    background:#ffdbdb;
+    border-color:#ff0000;
+}
+
+
+/* ---------------- MOBILE RESPONSIVE ---------------- */
+
+@media (max-width: 600px){
+
+    .container{
+        width: 95%;
+        padding: 25px;
+        margin-top: 60px;
+    }
+
+    .container h1{
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .container h2{
+        font-size: 20px;
+    }
+
+    .container ul li{
+        font-size: 16px;
+        min-height: 50px;
+        padding: 12px;
+    }
+
+    .container button{
+        width: 180px;
+        height: 50px;
+        font-size: 18px;
+    }
+
+}
+
+/* ---------------- TABLET ---------------- */
+
+@media (max-width: 900px){
+
+    .container{
+        margin-top: 80px;
+    }
+
+    .container h2{
+        font-size: 24px;
+    }
+
+}
